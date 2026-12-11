@@ -3,6 +3,7 @@ import type { PageServerLoad } from './$types';
 
 export const load = (async () => {
 	const date = Temporal.Now.plainDateISO().toString();
+	console.log('TODAYS DATE IS ', date);
 	const today = await schedule.day(date);
 	if (!today.success) {
 		throw today.error;
