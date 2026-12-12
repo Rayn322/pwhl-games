@@ -16,6 +16,8 @@
 			{@render teamScore(game, visitingTeam, false)}
 		</div>
 	{/if}
+{:else}
+	<p class="p-4 text-lg font-semibold">no games today</p>
 {/each}
 
 {#snippet teamScore(game: GameByDate, team: Team, home: boolean)}
